@@ -1,9 +1,10 @@
 .perfil{
-    max-width: 100%;
+    max-width: 50%;
     padding: 24px;
     margin: 24px;
     border-radius: 16px;
     hyphens: auto;
-    background: lightblue;
-    box-shadow: 0 8px 20px green;  
+    background: rgb(252, 223, 252);
+    box-shadow: 0 8px 20px rgb(255, 112, 231);  
 }
+img {width: 640px;height: 360px;}
